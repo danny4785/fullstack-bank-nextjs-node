@@ -1,0 +1,5 @@
+{
+  "name": "Test User",
+  "email": "test@example.com",
+  "body": "This is test data for Cypress fixtures"
+}
